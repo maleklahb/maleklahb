@@ -1,72 +1,65 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CF4F5F,100:6C63FF&height=200&section=header&text=Malek%20Lahbib&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Data%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Mobile&descAlignY=58" width="100%" alt="Malek Lahbib" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F5D4,50:7B2FF7,100:F107A3&height=260&section=header&text=MALEK%20LAHBIB&fontSize=60&fontColor=ffffff&animation=twinkling&desc=Turning%20data%20and%20code%20into%20products&descSize=18&descAlignY=68" width="100%" alt="Malek Lahbib" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=CF4F5F&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Malek+%F0%9F%91%8B;Business+Intelligence+student+%F0%9F%93%8A;Java+%26+Spring+Boot+developer+%E2%98%95;Building+apps+with+React+and+Flutter+%F0%9F%93%B1" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=24&duration=2500&pause=600&color=00F5D4&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%F0%9F%92%BB;Mobile+Builder+%F0%9F%93%B1;Business+Intelligence+Student+%F0%9F%93%8A;Open+to+a+PFE+2026-2027+%F0%9F%9A%80" alt="Typing animation" />
 
-<img src="https://komarev.com/ghpvc/?username=maleklahb&label=PROFILE+VIEWS&color=CF4F5F&style=flat" alt="Profile views" />
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=maleklahb&label=VISITORS&color=7B2FF7&style=for-the-badge" alt="Visitors" />
 
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=700&color=7EE787&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=%24+whoami;malek+%E2%80%94+BI+student+%26+developer;%24+.%2Fbuild.sh+--stack+java%2Creact%2Cflutter;Compiling+ideas...+100%25;%24+git+push+origin+future+%F0%9F%9A%80" alt="Animated coding terminal" />
-</div>
+---
 
-## 🧠 `SELECT * FROM malek;`
+## ⚡ About me
 
-```sql
-SELECT role, school, location, focus, status
-FROM   developers
-WHERE  name = 'Malek Lahbib';
+```yaml
+name: Malek Lahbib
+school: ISG Bizerte 🇹🇳
+field: Business Intelligence
+passions: [software development, applied AI, data]
+looking_for: PFE 2026-2027
 ```
 
-| role | school | location | focus | status |
-|---|---|---|---|---|
-| BI student | ISG Bizerte | Tunisia 🇹🇳 | Software dev & applied AI | 🔎 Looking for a PFE (2026–2027) |
-
-## 🛠️ My toolbox
+## 🧬 Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,js,nodejs,react,flutter,html,c,postgres,git,github,vscode,idea&perline=7" alt="Java, Spring Boot, JavaScript, Node.js, React, Flutter, HTML, C, PostgreSQL, Git, GitHub, VS Code, IntelliJ IDEA" />
+<img src="https://skillicons.dev/icons?i=java,spring,js,nodejs,react,flutter,html,c,postgres,git,github,vscode,idea&perline=7&theme=dark" alt="Java, Spring Boot, JavaScript, Node.js, React, Flutter, HTML, C, PostgreSQL, Git, GitHub, VS Code, IntelliJ IDEA" />
 
 <br/><br/>
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge)
-![Cloudera](https://img.shields.io/badge/Cloudera-F96702?style=for-the-badge)
-![UML](https://img.shields.io/badge/UML-6C63FF?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power%20BI-000000?style=for-the-badge&labelColor=000000&color=F2C811)
+![SQL](https://img.shields.io/badge/SQL-00F5D4?style=for-the-badge)
+![RStudio](https://img.shields.io/badge/RStudio-7B2FF7?style=for-the-badge)
+![Cloudera](https://img.shields.io/badge/Cloudera-F107A3?style=for-the-badge)
+![UML](https://img.shields.io/badge/UML-00B4D8?style=for-the-badge)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge)
-![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge)
 
 </div>
 
-## 🚀 Things I've built (and am building)
+## 🏆 Featured projects
 
-| Project | What it does |
-|---|---|
-| 🧑‍💻 **DevOnDeck** *(in progress)* | A platform connecting developers and recruiters, built in Scrum sprints |
-| 🐾 **PetAdopt** | Full-stack platform linking pet owners, vets and adopters in Tunisia |
-| 🏫 **School Microservice** | A school application built as microservices |
-| 🧴 **Luminosa** | Skincare e-commerce shop with cart and order management (PHP/MySQL) |
-| 📊 **Retail Star Schema BI** | ETL and Power BI analysis on a retail dataset |
+<table>
+  <tr>
+    <td width="50%"><h3>🧑‍💻 DevOnDeck</h3>Connecting developers and recruiters. <i>In progress</i></td>
+    <td width="50%"><h3>🐾 PetAdopt</h3>Pet owners, vets and adopters in Tunisia, on one platform.</td>
+  </tr>
+  <tr>
+    <td><h3>📊 Retail BI</h3>ETL and Power BI on a retail star schema.</td>
+    <td><h3>🧴 Luminosa</h3>Skincare e-commerce shop in PHP/MySQL.</td>
+  </tr>
+</table>
 
-## ⚙️ My daily pipeline
-
-```mermaid
-flowchart LR
-    A[☕ Coffee] --> B[📐 Design in UML]
-    B --> C[💻 Code]
-    C --> D{🐛 Bug?}
-    D -- Yes --> C
-    D -- No --> E[🚀 Push to GitHub]
-```
+## 📈 My GitHub activity
 
 <div align="center">
 
-### 💬 Let's build something together!
+<img src="https://streak-stats.demolab.com?user=maleklahb&theme=radical&hide_border=true" alt="GitHub streak" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:CF4F5F&height=100&section=footer" width="100%" alt="" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=maleklahb&theme=react-dark&hide_border=true&area=true" width="100%" alt="Activity graph" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F107A3,50:7B2FF7,100:00F5D4&height=120&section=footer" width="100%" alt="" />
 
 </div>
