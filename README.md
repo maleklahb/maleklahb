@@ -6,6 +6,10 @@
 
 <br/>
 
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="400" alt="Girl coding on a laptop" />
+
+<br/>
+
 <img src="https://komarev.com/ghpvc/?username=maleklahb&label=VISITORS&color=7B2FF7&style=for-the-badge" alt="Visitors" />
 
 </div>
