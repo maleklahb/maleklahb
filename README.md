@@ -1,47 +1,68 @@
-<div align="center" width="50">
+<div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" href="https://github.com/Malek" alt="Workspace"  width="40%"/><br> 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CF4F5F,100:6C63FF&height=200&section=header&text=Malek%20Lahbib&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Data%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Mobile&descAlignY=58" width="100%" alt="Malek Lahbib" />
 
-<details>
-<p><strong> <summary>  Busy coding & Vibing to :    </summary> </strong></p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=CF4F5F&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Malek+%F0%9F%91%8B;Business+Intelligence+student+%F0%9F%93%8A;Java+%26+Spring+Boot+developer+%E2%98%95;Building+apps+with+React+and+Flutter+%F0%9F%93%B1" alt="Typing animation" />
 
-[![Spotify](https://spotify-readme.sp-xd.vercel.app/api/spotify)](https://open.spotify.com/user/Malek) <be>
+<img src="https://komarev.com/ghpvc/?username=maleklahb&label=PROFILE+VIEWS&color=CF4F5F&style=flat" alt="Profile views" />
 
-</details>
-
-![Totals Hits](https://komarev.com/ghpvc/?username=Malek&style=flat&color=orange&label=PROFILE+VIEWS)
 </div>
 
-<hr></hr>
+## 🧠 `SELECT * FROM malek;`
 
-## Hi, I'm Malek 👋
-### Information Management Student | Data & Business Intelligence Enthusiast
+```sql
+SELECT role, school, location, focus, status
+FROM   developers
+WHERE  name = 'Malek Lahbib';
+```
 
--  I'm an Information Management student from **Tunisia** with a strong interest in technology, data, and business intelligence.
--  I enjoy transforming problems into practical technical solutions and continuously improving my programming and data skills.
--  **My Goal:** Build real-world projects, strengthen my technical skills, and prepare myself for opportunities in Data, Business Intelligence, and Information Technology.
+| role | school | location | focus | status |
+|---|---|---|---|---|
+| BI student | ISG Bizerte | Tunisia 🇹🇳 | Software dev & applied AI | 🔎 Looking for a PFE (2026–2027) |
 
----
+## 🛠️ My toolbox
 
-![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
-![semicolon](https://img.shields.io/badge/-%3A-orange)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
-![Vscode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![UML](https://img.shields.io/badge/UML-FABD14?style=flat&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=flat&logo=rstudioide&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
-```dart
+<div align="center">
 
+<img src="https://skillicons.dev/icons?i=java,spring,js,nodejs,react,flutter,html,c,postgres,git,github,vscode,idea&perline=7" alt="Java, Spring Boot, JavaScript, Node.js, React, Flutter, HTML, C, PostgreSQL, Git, GitHub, VS Code, IntelliJ IDEA" />
+
+<br/><br/>
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge)
+![Cloudera](https://img.shields.io/badge/Cloudera-F96702?style=for-the-badge)
+![UML](https://img.shields.io/badge/UML-6C63FF?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge)
+![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge)
+
+</div>
+
+## 🚀 Things I've built (and am building)
+
+| Project | What it does |
+|---|---|
+| 🧑‍💻 **DevOnDeck** *(in progress)* | A platform connecting developers and recruiters, built in Scrum sprints |
+| 🐾 **PetAdopt** | Full-stack platform linking pet owners, vets and adopters in Tunisia |
+| 🏫 **School Microservice** | A school application built as microservices |
+| 🧴 **Luminosa** | Skincare e-commerce shop with cart and order management (PHP/MySQL) |
+| 📊 **Retail Star Schema BI** | ETL and Power BI analysis on a retail dataset |
+
+## ⚙️ My daily pipeline
+
+```mermaid
+flowchart LR
+    A[☕ Coffee] --> B[📐 Design in UML]
+    B --> C[💻 Code]
+    C --> D{🐛 Bug?}
+    D -- Yes --> C
+    D -- No --> E[🚀 Push to GitHub]
+```
+
+<div align="center">
+
+### 💬 Let's build something together!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:CF4F5F&height=100&section=footer" width="100%" alt="" />
+
+</div>
