@@ -8,6 +8,10 @@
 
 </div>
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=700&color=7EE787&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=%24+whoami;malek+%E2%80%94+BI+student+%26+developer;%24+.%2Fbuild.sh+--stack+java%2Creact%2Cflutter;Compiling+ideas...+100%25;%24+git+push+origin+future+%F0%9F%9A%80" alt="Animated coding terminal" />
+</div>
+
 ## 🧠 `SELECT * FROM malek;`
 
 ```sql
